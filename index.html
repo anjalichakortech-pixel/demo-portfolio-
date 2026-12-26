@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio | Your Name</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="ring"></div></div>
+<div id="cursor"></div><div id="bar"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="glass">
+ <a href="#home" class="logo" data-name></a>
+ <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+ <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="home" class="hero">
+ <div>
+  <h1>Hello, I’m <span data-name></span>.</h1>
+  <p class="sub">Creative Developer | AI Enthusiast | Designer</p>
+  <p class="type">I work with <b id="typed"></b></p>
+  <a class="btn" href="#projects">Explore My Work</a> <a class="btn ghost" href="#contact">Contact Me</a>
+ </div>
+ <div class="frame tilt"><img src="assets/profile.svg" alt="Profile photo"></div>
+</section>
+<section id="about" class="split">
+ <div class="photo tilt"><img src="assets/profile.svg" alt="About photo" loading="lazy"></div>
+ <div class="reveal">
+  <h2>About me</h2>
+  <p>[Write 2–3 lines: who you are, what you build and what you want to do next.]</p>
+  <dl>
+   <dt>Education</dt><dd>[Degree, branch, college name, year]</dd>
+   <dt>Learning journey</dt><dd>[How you started coding and what you learned]</dd>
+   <dt>Interests</dt><dd>[AI, design, web…]</dd>
+   <dt>Goals</dt><dd>[Your short and long term goals]</dd>
+   <dt>Achievements</dt><dd>[Add your real achievements]</dd>
+  </dl>
+ </div>
+</section>
+<section id="skills"><h2>My skills</h2><div id="skillGrid" class="grid"></div></section>
+<section id="projects"><h2>My projects</h2><div id="filters"></div><div id="projectGrid" class="projects"></div></section>
+<section id="achievements"><h2>Achievements and participation</h2><ol id="awards" class="line"></ol></section>
+<section id="journey"><h2>My journey</h2><div id="tabs" role="tablist"></div><article id="stage" class="glass" aria-live="polite"></article></section>
+<section id="contact" class="contact glass reveal">
+ <h2>Let’s connect</h2>
+ <p>Have a project, an opportunity or a hackathon team in mind?</p>
+ <a class="btn" id="mail">Send me an email</a>
+ <p><a id="linkedin" target="_blank" rel="noopener">LinkedIn</a> <a id="github" target="_blank" rel="noopener">GitHub</a></p>
+ <p id="mailText"></p>
+</section>
+</main>
+<script src="data.js"></script><script src="script.js"></script>
+</body>
+</html>
